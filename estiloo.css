@@ -1,0 +1,163 @@
+ul{
+    text-align: left;
+}
+
+
+.menu {
+    list-style: none;
+    padding: 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    background-color: rgba(250, 227, 227, 0.326);
+    
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+    display: block;
+    text-align: right;
+    font-family: "Unbounded", sans-serif;
+}
+
+
+.menu ul{
+    text-align: right;
+     
+}
+
+.menu li{
+display: inline-block;
+text-align: center;
+ 
+}
+
+.menu .navbar ul li a:hover{
+    color: rgba(226, 136, 152, 0.701);
+}
+
+h1{
+    font-size: 27px;
+    color: white;
+ text-align: center;
+}
+
+
+
+p{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    
+}
+h1{
+  font-family: "Unbounded", sans-serif;
+ 
+}
+
+.header{
+    background-image: url(florecitasrosas.jpg);
+     background-position: relative;
+    background-size: cover;
+    min-height: 57vh;
+     width: 100%;
+}
+
+
+.container{
+display: block;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+body {
+    background-color: rgb(250, 236, 239);
+}
+
+.info-content h2{
+    background-color: rgb(255, 255, 255);
+     font-family: "Unbounded", sans-serif;
+}
+
+.txt-p{
+    color: black;
+    background-color: white;
+     font-family: "Unbounded", sans-serif;
+     text-align: left;
+     font-size: 10px;
+}
+
+.importancia-content h3{
+    background-color: rgb(255, 255, 255);
+}
+
+.importanc li{
+  font-family:"Unbounded", sans-serif; 
+  font-size: 10px;
+}
+
+.consejos-content {
+      font-family:"Unbounded", sans-serif; 
+  font-size: 10px;
+}
+
+.consejos li{
+      font-family:"Unbounded", sans-serif; 
+  font-size: 10px;
+}
+
+section{
+    background-color: white;
+}
+
+div{
+    display: flex;
+    grid-row: column;
+
+}
+
+img{
+    min-width: 200px;
+    height: 200px;
+    float: left;
+    background-color: white;
+    
+}
+
+
+.text-box{
+     color: rgb(177, 131, 141);
+    
+}
+
+.text-box h4{
+font-size: 25px;
+
+}
+
+
+.text-box p{
+    font-size: 16px;
+   
+
+}
+
+h6{
+     font-size: 27px;
+    color: rgb(255, 254, 249);
+     text-align: center;
+       font-family: "Unbounded", sans-serif;
+  background: #f7c6e0;
+background: linear-gradient(85deg, rgba(247, 198, 224, 0.69) 0%, rgba(255, 181, 228, 0.26) 50%, rgba(237, 145, 183, 0.2) 100%);
+}
+
+
+
+
+footer{
+    color: rgb(250, 239, 243);
+    text-align: center;
+    background-color: rgba(231, 178, 195, 0.968);
+      font-family: "Unbounded", sans-serif;
+}

@@ -1,0 +1,74 @@
+.menu {
+    list-style: none;
+    padding: 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    background-color: rgba(250, 227, 227, 0.326);
+    
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+    display: block;
+    text-align: right;
+    font-family: "Unbounded", sans-serif;
+}
+
+
+.menu ul{
+    text-align: right;
+     
+}
+
+.menu li{
+display: inline-block;
+text-align: center;
+ 
+}
+
+.menu .navbar ul li a:hover{
+    color: rgba(100, 203, 116, 0.701);
+}
+
+header{
+  background-image: url(header3.jpg);
+   background-position: relative;
+    background-size: cover;
+    min-height: 40vh;
+     width: 100%;
+}
+h1{
+    font-size: 27px;
+    color: white;
+ text-align: center;
+  font-family: "Unbounded", sans-serif;
+}
+
+.txt-p{
+    color: white;
+    text-align: center;
+}
+
+body{
+    background-color: rgba(103, 171, 89, 0.902);
+}
+
+.cuidados{
+    color: white;
+    background-color: rgba(69, 123, 69, 0.541);
+}
+.herramientas{
+    color: rgba(52, 101, 52, 0.804);
+    background-color: rgba(181, 215, 151, 0.815);
+}
+
+footer{
+   color: rgb(239, 250, 239);
+    text-align: center; 
+    background: #a2e094;
+background: linear-gradient(85deg, rgba(162, 224, 148, 0.69) 0%, rgba(96, 135, 88, 0.26) 50%, rgba(159, 227, 157, 0.16) 100%);
+font-family: "Unbounded", sans-serif;;
+}

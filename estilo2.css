@@ -1,0 +1,112 @@
+
+.menu {
+    list-style: none;
+    padding: 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    background-color: rgba(226, 198, 232, 0.164);
+    
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+    display: block;
+    text-align: right;
+    font-family: "Unbounded", sans-serif;
+}
+
+
+.menu ul{
+    text-align: right;
+     
+}
+
+.menu li{
+display: inline-block;
+text-align: center;
+ 
+}
+
+.menu .navbar ul li a:hover{
+    color: rgba(217, 136, 226, 0.701);
+}
+
+header{
+  background-image: url(header2.jpg);
+   background-position: relative;
+    background-size: cover;
+    min-height: 40vh;
+     width: 100%;
+}
+h1{
+    font-size: 27px;
+    color: white;
+ text-align: center;
+  font-family: "Unbounded", sans-serif;
+}
+
+.txt-p{
+    color: white;
+    text-align: center;
+}
+
+body{
+    background-color: rgba(150, 116, 159, 0.406);
+}
+
+.txt-box{
+    color: black;
+    background-color: white;
+     font-family: "Unbounded", sans-serif;
+     text-align: left;
+     font-size: 10px;
+}
+
+.continuacion-content {
+    background-color: rgba(255, 233, 254, 0.936);
+}
+
+h2{
+    color: rgb(254, 240, 253);font-family: "Unbounded", sans-serif;font-size: 30px;
+}
+
+h3{
+    color:  rgb(254, 240, 253);font-family: "Unbounded", sans-serif;font-size: 30px;
+}
+
+h4{
+    color: rgb(254, 240, 253);font-family: "Unbounded", sans-serif;font-size: 30px;
+}
+
+h5{
+    color:  rgb(254, 240, 253);font-family: "Unbounded", sans-serif;font-size: 30px;
+}
+
+h6{
+    color: rgb(254, 240, 253);font-family: "Unbounded", sans-serif;font-size: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    color: rgb(250, 239, 243);
+    text-align: center;
+   background: #f2cbf0;
+background: linear-gradient(85deg, rgba(242, 203, 240, 0.69) 0%, rgba(245, 217, 255, 0.26) 50%, rgba(251, 191, 255, 0.16) 100%);
+      font-family: "Unbounded", sans-serif;
+}
